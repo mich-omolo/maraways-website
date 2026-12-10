@@ -1,0 +1,764 @@
+[
+  {
+    "id": "dxb5",
+    "slug": "dubai",
+    "name": "Dubai",
+    "nights": 4,
+    "price": 1150,
+    "mode": "air",
+    "scene": "dubai",
+    "image": "",
+    "stops": [
+      "nbo",
+      "dxb",
+      "nbo"
+    ],
+    "meta": "4 nights · 5 hr flight · desert and skyline",
+    "blurb": "The easiest long weekend out of Nairobi. Five hours each way, no jet lag, and a visa we process in-house. Desert safari, Burj Khalifa and the Marina, with a dhow dinner on the creek.",
+    "best": "November to March. June to August is very hot but hotel rates fall sharply.",
+    "days": [
+      {
+        "title": "Arrive Dubai",
+        "text": "Evening flight or morning departure from JKIA, met at the airport and transferred to the hotel."
+      },
+      {
+        "title": "City tour",
+        "text": "Old Dubai, the creek and the souks in the morning, Burj Khalifa observation deck in the late afternoon."
+      },
+      {
+        "title": "Desert safari",
+        "text": "Free morning. Afternoon dune drive, camel ride and dinner at a desert camp."
+      },
+      {
+        "title": "Free day",
+        "text": "Shopping, the Marina, Palm Jumeirah or a day trip to Abu Dhabi and the Grand Mosque."
+      },
+      {
+        "title": "Fly home",
+        "text": "Transfer to the airport for the flight back to Nairobi."
+      }
+    ]
+  },
+  {
+    "id": "znz4",
+    "slug": "zanzibar",
+    "name": "Zanzibar",
+    "nights": 4,
+    "price": 890,
+    "mode": "air",
+    "scene": "dhow",
+    "image": "",
+    "stops": [
+      "nbo",
+      "znz",
+      "nbo"
+    ],
+    "meta": "4 nights · 1.5 hr flight · Stone Town and the north",
+    "blurb": "The shortest beach flight there is. Two nights in Stone Town for the spice markets and the old quarter, two on the sand at Nungwi or Kendwa.",
+    "best": "June to October and December to February. April and May are the long rains.",
+    "days": [
+      {
+        "title": "Arrive Zanzibar",
+        "text": "Ninety minutes from Nairobi. Transfer into Stone Town and an evening at the Forodhani night market."
+      },
+      {
+        "title": "Stone Town and spices",
+        "text": "A guided walk through the old quarter, then a spice farm in the afternoon."
+      },
+      {
+        "title": "North to the beach",
+        "text": "Transfer to Nungwi or Kendwa on the northern tip, where the tide does not strand the swimming."
+      },
+      {
+        "title": "Beach day",
+        "text": "Free. Snorkelling at Mnemba atoll, a sunset dhow, or nothing."
+      },
+      {
+        "title": "Fly home",
+        "text": "Transfer to the airport for the return flight."
+      }
+    ]
+  },
+  {
+    "id": "vfa4",
+    "slug": "victoria-falls",
+    "name": "Victoria Falls",
+    "nights": 4,
+    "price": 1420,
+    "mode": "air",
+    "scene": "tsavo",
+    "image": "",
+    "stops": [
+      "nbo",
+      "vfa",
+      "nbo"
+    ],
+    "meta": "4 nights · the Zambezi",
+    "blurb": "The falls from both the Zimbabwean and Zambian sides, a sunset cruise on the Zambezi, and Devil’s Pool between August and December when the water drops.",
+    "best": "February to May for full flow; August to December for Devil’s Pool and clearer views.",
+    "days": [
+      {
+        "title": "Arrive Victoria Falls",
+        "text": "Flight via Johannesburg or Lusaka. Transfer to the hotel, evening at leisure."
+      },
+      {
+        "title": "The falls",
+        "text": "A guided morning walk along the Zimbabwean rim, then a sunset cruise on the Zambezi."
+      },
+      {
+        "title": "Zambian side",
+        "text": "Across the bridge to Livingstone for the eastern cataract, and Devil’s Pool in season."
+      },
+      {
+        "title": "Free day",
+        "text": "Optional helicopter flight, rafting below the gorge, or a walk in Zambezi National Park."
+      },
+      {
+        "title": "Fly home",
+        "text": "Transfer to the airport for the return flight to Nairobi."
+      }
+    ]
+  },
+  {
+    "id": "cpt6",
+    "slug": "cape-town",
+    "name": "Cape Town & the Winelands",
+    "nights": 6,
+    "price": 1790,
+    "mode": "air",
+    "scene": "beach",
+    "image": "beachgetaways.jpg",
+    "stops": [
+      "nbo",
+      "cpt",
+      "nbo"
+    ],
+    "meta": "6 nights · Table Mountain, Stellenbosch",
+    "blurb": "Table Mountain, the Cape peninsula and Boulders penguins, then two nights inland at Stellenbosch or Franschhoek for the estates.",
+    "best": "November to March is the Cape summer. May to August is wet but much cheaper.",
+    "days": [
+      {
+        "title": "Arrive Cape Town",
+        "text": "Overnight flight from Nairobi. Transfer to the hotel and an easy first day."
+      },
+      {
+        "title": "Table Mountain and the city",
+        "text": "Cable car up the mountain in the morning, Bo-Kaap and the waterfront in the afternoon."
+      },
+      {
+        "title": "Cape peninsula",
+        "text": "Chapman’s Peak, Cape Point and the penguin colony at Boulders beach, a full day out."
+      },
+      {
+        "title": "To the Winelands",
+        "text": "Transfer inland to Stellenbosch. Two estates in the afternoon."
+      },
+      {
+        "title": "Franschhoek",
+        "text": "The wine tram, or the Huguenot quarter and lunch at an estate."
+      },
+      {
+        "title": "Back to the city",
+        "text": "Return to Cape Town, free afternoon for Kirstenbosch or the markets."
+      },
+      {
+        "title": "Fly home",
+        "text": "Transfer to the airport for the overnight flight."
+      }
+    ]
+  },
+  {
+    "id": "sez5",
+    "slug": "seychelles",
+    "name": "Seychelles",
+    "nights": 5,
+    "price": 2240,
+    "mode": "air",
+    "scene": "beach",
+    "image": "beachgetaways.jpg",
+    "stops": [
+      "nbo",
+      "sez",
+      "nbo"
+    ],
+    "meta": "5 nights · Mahé and Praslin",
+    "blurb": "Direct from Nairobi, no visa needed for Kenyan passports. Mahé for the first nights, then the ferry to Praslin and Anse Lazio.",
+    "best": "April to May and October to November, between the two trade winds.",
+    "days": [
+      {
+        "title": "Arrive Mahé",
+        "text": "Direct flight from Nairobi. Transfer to the hotel on Beau Vallon or the south coast."
+      },
+      {
+        "title": "Mahé",
+        "text": "Free. Morne Seychellois, the Victoria market, or the beaches on the west coast."
+      },
+      {
+        "title": "Ferry to Praslin",
+        "text": "An hour by catamaran. Afternoon at Anse Lazio or Côte d’Or."
+      },
+      {
+        "title": "Praslin and La Digue",
+        "text": "Vallée de Mai in the morning, then the short ferry to La Digue for Anse Source d’Argent."
+      },
+      {
+        "title": "Free day",
+        "text": "Snorkelling, a boat to Curieuse, or the beach."
+      },
+      {
+        "title": "Fly home",
+        "text": "Ferry or short flight back to Mahé for the return to Nairobi."
+      }
+    ]
+  },
+  {
+    "id": "mru6",
+    "slug": "mauritius",
+    "name": "Mauritius",
+    "nights": 6,
+    "price": 1980,
+    "mode": "air",
+    "scene": "beach",
+    "image": "beachgetaways.jpg",
+    "stops": [
+      "nbo",
+      "mru",
+      "nbo"
+    ],
+    "meta": "6 nights · all-inclusive resorts",
+    "blurb": "The honeymoon standard. All-inclusive on the north or west coast, with Chamarel, the Black River gorges and a catamaran day built in.",
+    "best": "May to December. January to March is cyclone season.",
+    "days": [
+      {
+        "title": "Arrive Mauritius",
+        "text": "Overnight flight. Transfer to the resort and the rest of the day at leisure."
+      },
+      {
+        "title": "Resort day",
+        "text": "Free. Most resorts include non-motorised watersports and a reef snorkel."
+      },
+      {
+        "title": "South-west tour",
+        "text": "Chamarel coloured earths, the waterfall and the Black River gorges."
+      },
+      {
+        "title": "Catamaran day",
+        "text": "A full day on the water to Île aux Cerfs or Gabriel island, lunch on board."
+      },
+      {
+        "title": "Free day",
+        "text": "Port Louis and the Caudan waterfront, or nothing at all."
+      },
+      {
+        "title": "Free day",
+        "text": "Beach, spa, or a round at one of the island courses."
+      },
+      {
+        "title": "Fly home",
+        "text": "Transfer to the airport for the return flight."
+      }
+    ]
+  },
+  {
+    "id": "cai7",
+    "slug": "egypt-cairo-and-the-nile",
+    "name": "Egypt: Cairo & the Nile",
+    "nights": 7,
+    "price": 1680,
+    "mode": "air",
+    "scene": "dubai",
+    "image": "",
+    "stops": [
+      "nbo",
+      "cai",
+      "lxr",
+      "cai",
+      "nbo"
+    ],
+    "meta": "7 nights · pyramids and a river cruise",
+    "blurb": "Giza and the Egyptian Museum, then fly south for a four-night cruise between Luxor and Aswan — the temples arrive by boat rather than by bus.",
+    "best": "October to April. Upper Egypt is punishing in high summer.",
+    "days": [
+      {
+        "title": "Arrive Cairo",
+        "text": "Met at the airport and transferred to the hotel."
+      },
+      {
+        "title": "Giza and the museum",
+        "text": "The pyramids and the Sphinx in the morning, the Grand Egyptian Museum in the afternoon."
+      },
+      {
+        "title": "Fly to Luxor",
+        "text": "Short flight south. Karnak and Luxor temples, then boarding the cruise boat."
+      },
+      {
+        "title": "West Bank",
+        "text": "Valley of the Kings, Hatshepsut’s temple and the Colossi, sailing on in the afternoon."
+      },
+      {
+        "title": "Edfu and Kom Ombo",
+        "text": "Two temples on the riverbank, reached from the boat."
+      },
+      {
+        "title": "Aswan",
+        "text": "The High Dam, Philae temple and a felucca around Elephantine island."
+      },
+      {
+        "title": "Back to Cairo",
+        "text": "Fly north. Free afternoon for Khan el-Khalili and Islamic Cairo."
+      },
+      {
+        "title": "Fly home",
+        "text": "Transfer to the airport for the flight to Nairobi."
+      }
+    ]
+  },
+  {
+    "id": "ist7",
+    "slug": "turkey-istanbul-and-cappadocia",
+    "name": "Turkey: Istanbul & Cappadocia",
+    "nights": 7,
+    "price": 1540,
+    "mode": "air",
+    "scene": "dubai",
+    "image": "",
+    "stops": [
+      "nbo",
+      "ist",
+      "cap",
+      "ist",
+      "nbo"
+    ],
+    "meta": "7 nights · bazaars and balloons",
+    "blurb": "Three nights across the Bosphorus in Istanbul, then the short hop to Cappadocia for the cave hotels and a sunrise balloon over the valleys.",
+    "best": "April to June and September to October. Winter is cold but the balloons still fly.",
+    "days": [
+      {
+        "title": "Arrive Istanbul",
+        "text": "Met at the airport and transferred to the old city."
+      },
+      {
+        "title": "Old Istanbul",
+        "text": "Hagia Sophia, the Blue Mosque, Topkapi and the Basilica Cistern on foot."
+      },
+      {
+        "title": "Bosphorus and bazaars",
+        "text": "A morning ferry up the strait, afternoon in the Grand Bazaar and the spice market."
+      },
+      {
+        "title": "Fly to Cappadocia",
+        "text": "Short flight to Kayseri or Nevşehir. Afternoon in Göreme open-air museum."
+      },
+      {
+        "title": "Balloon and valleys",
+        "text": "Sunrise balloon, then the underground city at Kaymaklı and the Rose valley."
+      },
+      {
+        "title": "Back to Istanbul",
+        "text": "Morning flight, free afternoon on the Asian side or in Karaköy."
+      },
+      {
+        "title": "Free day",
+        "text": "Shopping, a hammam, or the Prince’s Islands."
+      },
+      {
+        "title": "Fly home",
+        "text": "Transfer to the airport for the return flight."
+      }
+    ]
+  },
+  {
+    "id": "umr7",
+    "slug": "umrah-makkah-and-madinah",
+    "name": "Umrah: Makkah & Madinah",
+    "nights": 7,
+    "price": 1750,
+    "mode": "air",
+    "scene": "dubai",
+    "image": "",
+    "stops": [
+      "nbo",
+      "jed",
+      "mak",
+      "med",
+      "jed",
+      "nbo"
+    ],
+    "meta": "7 nights · visa and ziyarah included",
+    "blurb": "Flights via Jeddah, hotels within walking distance of the Haram in both cities, visa processing, and a guided ziyarah of the historic sites. Group departures year round.",
+    "best": "Year round. Ramadan is the busiest and most expensive period and books far ahead.",
+    "days": [
+      {
+        "title": "Travel to Jeddah",
+        "text": "Flight from Nairobi, met on arrival and transferred by road to Makkah."
+      },
+      {
+        "title": "Makkah",
+        "text": "Performing Umrah with a guide, at your own pace."
+      },
+      {
+        "title": "Makkah",
+        "text": "Free for worship. Optional ziyarah of Jabal al-Nour and the historic sites."
+      },
+      {
+        "title": "To Madinah",
+        "text": "Transfer north by road or high-speed rail, hotel near the Prophet’s Mosque."
+      },
+      {
+        "title": "Madinah",
+        "text": "Ziyarah of Quba, Qiblatain and the site of Uhud with a guide."
+      },
+      {
+        "title": "Madinah",
+        "text": "Free for worship."
+      },
+      {
+        "title": "Return to Jeddah",
+        "text": "Transfer to Jeddah, free time, then the flight home."
+      },
+      {
+        "title": "Arrive Nairobi",
+        "text": "Arrival at JKIA and transfer to your home or hotel."
+      }
+    ]
+  },
+  {
+    "id": "del7",
+    "slug": "india-golden-triangle",
+    "name": "India: the Golden Triangle",
+    "nights": 7,
+    "price": 1460,
+    "mode": "air",
+    "scene": "dubai",
+    "image": "",
+    "stops": [
+      "nbo",
+      "del",
+      "agr",
+      "jai",
+      "del",
+      "nbo"
+    ],
+    "meta": "7 nights · Delhi, Agra, Jaipur",
+    "blurb": "Old and New Delhi, the Taj Mahal at sunrise, and the forts and palaces of Jaipur, driven between on the expressway rather than flown.",
+    "best": "October to March. April to June is extremely hot.",
+    "days": [
+      {
+        "title": "Arrive Delhi",
+        "text": "Met at the airport and transferred to the hotel."
+      },
+      {
+        "title": "Delhi",
+        "text": "Jama Masjid and Chandni Chowk in the old city, Humayun’s tomb and Qutub Minar in the new."
+      },
+      {
+        "title": "To Agra",
+        "text": "Three hours on the expressway. Agra fort in the afternoon."
+      },
+      {
+        "title": "Taj Mahal",
+        "text": "At sunrise, before the crowds and the heat. On to Jaipur in the afternoon, stopping at Fatehpur Sikri."
+      },
+      {
+        "title": "Jaipur",
+        "text": "Amber fort by jeep in the morning, the City Palace and Jantar Mantar after lunch."
+      },
+      {
+        "title": "Jaipur to Delhi",
+        "text": "The road north, free evening in Delhi."
+      },
+      {
+        "title": "Free day",
+        "text": "Shopping in Delhi, or a day trip to Rishikesh if you prefer."
+      },
+      {
+        "title": "Fly home",
+        "text": "Transfer to the airport for the return flight."
+      }
+    ]
+  },
+  {
+    "id": "bkk8",
+    "slug": "thailand-bangkok-and-phuket",
+    "name": "Thailand: Bangkok & Phuket",
+    "nights": 8,
+    "price": 1890,
+    "mode": "air",
+    "scene": "beach",
+    "image": "beachgetaways.jpg",
+    "stops": [
+      "nbo",
+      "bkk",
+      "hkt",
+      "bkk",
+      "nbo"
+    ],
+    "meta": "8 nights · city then islands",
+    "blurb": "Three nights of temples, markets and river boats in Bangkok, then five on Phuket or Krabi with the Phi Phi islands by longtail.",
+    "best": "November to March is the dry season on the Andaman coast.",
+    "days": [
+      {
+        "title": "Arrive Bangkok",
+        "text": "Overnight flight, met on arrival and transferred to the hotel."
+      },
+      {
+        "title": "Bangkok temples",
+        "text": "The Grand Palace, Wat Pho and Wat Arun, reached by river boat."
+      },
+      {
+        "title": "Markets",
+        "text": "A floating market in the morning, Chatuchak or the night markets after dark."
+      },
+      {
+        "title": "Fly to Phuket",
+        "text": "Short domestic flight. Transfer to the beach hotel."
+      },
+      {
+        "title": "Phi Phi islands",
+        "text": "A full day by speedboat to Maya bay and the lagoons, with snorkelling."
+      },
+      {
+        "title": "Free day",
+        "text": "Beach, Old Phuket town, or a cooking class."
+      },
+      {
+        "title": "Free day",
+        "text": "Phang Nga bay by kayak, or nothing."
+      },
+      {
+        "title": "Back to Bangkok",
+        "text": "Return flight, free evening for last shopping."
+      },
+      {
+        "title": "Fly home",
+        "text": "Transfer to Suvarnabhumi for the flight to Nairobi."
+      }
+    ]
+  },
+  {
+    "id": "mle5",
+    "slug": "maldives",
+    "name": "Maldives",
+    "nights": 5,
+    "price": 2450,
+    "mode": "air",
+    "scene": "beach",
+    "image": "beachgetaways.jpg",
+    "stops": [
+      "nbo",
+      "mle",
+      "nbo"
+    ],
+    "meta": "5 nights · overwater villas",
+    "blurb": "One island, one resort, a seaplane or speedboat from Malé. Half board or all-inclusive, with the house reef a few steps off the deck.",
+    "best": "November to April is the dry season.",
+    "days": [
+      {
+        "title": "Arrive Malé",
+        "text": "Met at the airport and transferred to the resort by speedboat or seaplane."
+      },
+      {
+        "title": "Resort",
+        "text": "Free. The house reef, the dive centre, or the hammock."
+      },
+      {
+        "title": "Resort",
+        "text": "Free. An optional dolphin cruise or a sandbank picnic."
+      },
+      {
+        "title": "Resort",
+        "text": "Free. Snorkelling safari or a spa day."
+      },
+      {
+        "title": "Resort",
+        "text": "Free."
+      },
+      {
+        "title": "Fly home",
+        "text": "Transfer back to Malé for the flight to Nairobi."
+      }
+    ]
+  },
+  {
+    "id": "sin8",
+    "slug": "singapore-and-malaysia",
+    "name": "Singapore & Malaysia",
+    "nights": 8,
+    "price": 2180,
+    "mode": "air",
+    "scene": "dubai",
+    "image": "",
+    "stops": [
+      "nbo",
+      "sin",
+      "kul",
+      "sin",
+      "nbo"
+    ],
+    "meta": "8 nights · twin centre",
+    "blurb": "Gardens by the Bay, Sentosa and the hawker centres, then the train or a short flight to Kuala Lumpur and Langkawi.",
+    "best": "Year round, though February to April is driest.",
+    "days": [
+      {
+        "title": "Arrive Singapore",
+        "text": "Overnight flight, met on arrival and transferred to the hotel."
+      },
+      {
+        "title": "Singapore",
+        "text": "Gardens by the Bay, Marina Bay Sands and the evening light show."
+      },
+      {
+        "title": "Sentosa",
+        "text": "The island for the day, or the zoo and the night safari instead."
+      },
+      {
+        "title": "To Kuala Lumpur",
+        "text": "Short flight or the train north. Afternoon at the Petronas towers."
+      },
+      {
+        "title": "Kuala Lumpur",
+        "text": "Batu caves in the morning, Merdeka square and the markets after."
+      },
+      {
+        "title": "Free day",
+        "text": "Genting highlands, Putrajaya, or shopping in Bukit Bintang."
+      },
+      {
+        "title": "Back to Singapore",
+        "text": "Return south, free evening on Orchard Road."
+      },
+      {
+        "title": "Free day",
+        "text": "Chinatown, Little India and the hawker centres."
+      },
+      {
+        "title": "Fly home",
+        "text": "Transfer to Changi for the flight to Nairobi."
+      }
+    ]
+  },
+  {
+    "id": "eur10",
+    "slug": "europe-paris-lucerne-rome",
+    "name": "Europe: Paris, Lucerne & Rome",
+    "nights": 10,
+    "price": 3290,
+    "mode": "air",
+    "scene": "dubai",
+    "image": "",
+    "stops": [
+      "nbo",
+      "cdg",
+      "zrh",
+      "rom",
+      "nbo"
+    ],
+    "meta": "10 nights · three cities, Schengen handled",
+    "blurb": "Paris, the Swiss lakes and Rome, linked by rail rather than three sets of airport queues. Schengen applications prepared and tracked by our visa desk.",
+    "best": "May to September. Apply for the Schengen visa at least eight weeks ahead.",
+    "days": [
+      {
+        "title": "Arrive Paris",
+        "text": "Overnight flight, met at Charles de Gaulle and transferred to the hotel."
+      },
+      {
+        "title": "Paris",
+        "text": "The Louvre, Notre-Dame and a Seine cruise in the evening."
+      },
+      {
+        "title": "Paris",
+        "text": "Versailles for the day, or Montmartre and the Musée d’Orsay."
+      },
+      {
+        "title": "Free day",
+        "text": "Disneyland Paris, or shopping and the Eiffel tower."
+      },
+      {
+        "title": "Train to Switzerland",
+        "text": "High-speed rail to Basel and on to Lucerne. Afternoon on the lake."
+      },
+      {
+        "title": "Mount Pilatus",
+        "text": "Cogwheel railway and cable car, with the lake below all the way up."
+      },
+      {
+        "title": "Interlaken",
+        "text": "A day in the Bernese Oberland, with the option of Jungfraujoch."
+      },
+      {
+        "title": "Fly to Rome",
+        "text": "Short flight south. Evening in Trastevere."
+      },
+      {
+        "title": "Ancient Rome",
+        "text": "The Colosseum, the Forum and the Palatine in the morning, Trevi and the Pantheon after."
+      },
+      {
+        "title": "Vatican",
+        "text": "St Peter’s and the Vatican museums, booked ahead. Free afternoon."
+      },
+      {
+        "title": "Fly home",
+        "text": "Transfer to Fiumicino for the flight to Nairobi."
+      }
+    ]
+  },
+  {
+    "id": "pek8",
+    "slug": "china-beijing-and-shanghai",
+    "name": "China: Beijing & Shanghai",
+    "nights": 8,
+    "price": 2390,
+    "mode": "air",
+    "scene": "dubai",
+    "image": "",
+    "stops": [
+      "nbo",
+      "pek",
+      "sha",
+      "pek",
+      "nbo"
+    ],
+    "meta": "8 nights · wall, bund, bullet train",
+    "blurb": "The Great Wall at Mutianyu, the Forbidden City, then the bullet train south to Shanghai for the Bund and the water towns.",
+    "best": "April to May and September to October. Beijing winters are bitter.",
+    "days": [
+      {
+        "title": "Arrive Beijing",
+        "text": "Met at the airport and transferred to the hotel."
+      },
+      {
+        "title": "Forbidden City",
+        "text": "Tiananmen square, the Forbidden City and Jingshan park for the view back over it."
+      },
+      {
+        "title": "The Great Wall",
+        "text": "Mutianyu for the day, which is restored, walkable and far quieter than Badaling."
+      },
+      {
+        "title": "Temple of Heaven",
+        "text": "The park in the morning, the hutongs by rickshaw in the afternoon."
+      },
+      {
+        "title": "Bullet train to Shanghai",
+        "text": "Under five hours at 300 km/h. Evening on the Bund."
+      },
+      {
+        "title": "Shanghai",
+        "text": "Yu garden, the old town and the Shanghai museum, then the Pudong skyline at night."
+      },
+      {
+        "title": "Water town",
+        "text": "A day trip to Zhujiajiao or Suzhou, both an hour out."
+      },
+      {
+        "title": "Back to Beijing",
+        "text": "Return flight or train, free evening."
+      },
+      {
+        "title": "Fly home",
+        "text": "Transfer to the airport for the flight to Nairobi."
+      }
+    ]
+  }
+]

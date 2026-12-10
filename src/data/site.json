@@ -1,0 +1,36 @@
+{
+  "name": "Maraways Tours & Travel",
+  "shortName": "Maraways",
+  "tagline": "Safaris in. Holidays out.",
+  "description": "KATO-bonded Nairobi tour operator. Maasai Mara, Amboseli, Samburu, Tsavo and Rift Valley safaris on an interactive map, plus worldwide holidays, flights, transfers and visas.",
+  "baseUrl": "https://maraways.pages.dev",
+  "liveUrl": "https://maraways.co.ke",
+  "noindex": true,
+  "draft": true,
+  "phone": "+254 722 659 377",
+  "phoneRaw": "+254722659377",
+  "phone2": "+254 20 221 7610",
+  "phone2Raw": "+254202217610",
+  "whatsapp": "254722659377",
+  "email": "sales@maraways.co.ke",
+  "address": {
+    "street": "Bruce House, 3rd Floor, Standard Street",
+    "city": "Nairobi",
+    "country": "KE",
+    "lat": -1.2864,
+    "lng": 36.8172
+  },
+  "hours": "Monday to Friday, 8.00am – 6.00pm",
+  "founded": "2003",
+  "social": {
+    "instagram": "https://www.instagram.com/maraways_toursandtravel_",
+    "facebook": "https://www.facebook.com/share/19uWAuoPUk/"
+  },
+  "nav": [
+    { "label": "Safaris", "href": "/safaris/" },
+    { "label": "Holidays", "href": "/holidays/" },
+    { "label": "Services", "href": "/services/" },
+    { "label": "About", "href": "/about/" },
+    { "label": "Contact", "href": "/contact/" }
+  ]
+}

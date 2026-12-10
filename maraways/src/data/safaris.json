@@ -1,0 +1,136 @@
+[
+  {
+    "id": "mara3", "slug": "maasai-mara-3-days", "name": "Maasai Mara", "nights": 2, "price": 560,
+    "mode": "road", "scene": "mara", "image": "LionatMaasaiMara.jpg",
+    "stops": ["nairobi", "mara", "nairobi"],
+    "meta": "2 nights · road · the classic first safari",
+    "blurb": "Five and a half hours west, down the escarpment into the reserve, then two full days of game drives. Big cats are close to certain; between July and October the herds are in.",
+    "best": "July to October for the migration. January to March is quieter, greener and cheaper.",
+    "days": [
+      { "title": "Nairobi to the Mara", "text": "Collected from your hotel after breakfast. West through the Rift Valley viewpoint and Narok, arriving at camp for lunch. An afternoon game drive until dusk." },
+      { "title": "Full day in the reserve", "text": "Out at first light when the cats are still moving, back for brunch, then a long afternoon drive. In season, the day can be spent at the river waiting on a crossing." },
+      { "title": "Mara to Nairobi", "text": "A final morning drive, then the road back, arriving in the city by mid-afternoon. Drop at your hotel or the airport." }
+    ]
+  },
+  {
+    "id": "amb3", "slug": "amboseli-3-days", "name": "Amboseli", "nights": 2, "price": 495,
+    "mode": "road", "scene": "amboseli", "image": "elephants-at-amboseli.jpg",
+    "stops": ["nairobi", "amboseli", "nairobi"],
+    "meta": "2 nights · road · elephants under Kilimanjaro",
+    "blurb": "The shortest drive of any park worth two nights. Elephant families on open pan with Kilimanjaro behind them — the photograph everyone comes for.",
+    "best": "June to October and January to February, when the mountain is clearest.",
+    "days": [
+      { "title": "Nairobi to Amboseli", "text": "South on the Mombasa road, then west at Emali. Four hours to the gate, lunch at the lodge, afternoon drive on the pan." },
+      { "title": "Full day in the park", "text": "Early drive while Kilimanjaro is still uncovered — it usually clouds over by nine. Observation Hill at sunset for the view across the swamps." },
+      { "title": "Amboseli to Nairobi", "text": "Dawn drive, breakfast, and the road home by early afternoon." }
+    ]
+  },
+  {
+    "id": "sam3", "slug": "samburu-3-days", "name": "Samburu", "nights": 2, "price": 610,
+    "mode": "road", "scene": "samburu", "image": "samburu.jpg",
+    "stops": ["nairobi", "samburu", "nairobi"],
+    "meta": "2 nights · road · the dry north",
+    "blurb": "North around Mt Kenya into semi-desert. Grevy’s zebra, reticulated giraffe, gerenuk and Beisa oryx live here and almost nowhere else on the southern circuit.",
+    "best": "Year round. June to October is driest, and game concentrates on the river.",
+    "days": [
+      { "title": "Nairobi to Samburu", "text": "North past Mt Kenya and across the equator at Nanyuki. The green ends abruptly near Isiolo. Afternoon drive along the Ewaso Nyiro." },
+      { "title": "Full day in the reserve", "text": "Morning and afternoon drives for the five northern species, with time at the river where elephant and crocodile gather. An optional Samburu village visit." },
+      { "title": "Samburu to Nairobi", "text": "Early drive, then the long road south, back in the city by late afternoon." }
+    ]
+  },
+  {
+    "id": "tsavo4", "slug": "tsavo-west-and-east-4-days", "name": "Tsavo West & East", "nights": 3, "price": 640,
+    "mode": "road", "scene": "tsavo", "image": "3daystsavo.jpg",
+    "stops": ["nairobi", "tsavow", "tsavoe", "nairobi"],
+    "meta": "3 nights · road · red elephants, Mzima springs",
+    "blurb": "Kenya’s largest wilderness, split by the Mombasa road. Lava flows and spring-fed pools in the west, red-dusted elephants on open country in the east.",
+    "best": "June to October. The parks are hot and the rains make the eastern tracks hard going.",
+    "days": [
+      { "title": "Nairobi to Tsavo West", "text": "South-east to Mtito Andei, into the western park by lunch. Afternoon at Mzima Springs, where hippo and barbel are watched from a submerged hide." },
+      { "title": "Tsavo West", "text": "A full day among the lava flows and the Chyulu foothills, with the Shetani flow and Roaring Rocks. Leopard country, though they are rarely obliging." },
+      { "title": "Across to Tsavo East", "text": "Over the highway into the eastern park. Open red country, the Galana river, and the elephants that bathe in its dust until they turn the colour of the ground." },
+      { "title": "Tsavo East to Nairobi", "text": "Morning drive along the river, then north on the highway, in the city by mid-afternoon." }
+    ]
+  },
+  {
+    "id": "rift5", "slug": "rift-valley-lakes-5-days", "name": "Rift Valley lakes", "nights": 4, "price": 780,
+    "mode": "road", "scene": "nakuru", "image": "bird-inmara.jpg",
+    "stops": ["nairobi", "naivasha", "nakuru", "bogoria", "baringo", "nairobi"],
+    "meta": "4 nights · road · flamingo, rhino, hot springs",
+    "blurb": "Four lakes in a line up the valley floor, with the escarpment either side the whole way. Rhino at Nakuru, geysers at Bogoria, a boat on Baringo. Short driving days throughout.",
+    "best": "Year round. Flamingo numbers shift between the lakes, so the route covers several.",
+    "days": [
+      { "title": "Nairobi to Naivasha", "text": "A short drive down the escarpment. Afternoon boat on the lake among hippo and fish eagle, then a walk on Crescent Island where there are no predators." },
+      { "title": "Naivasha to Lake Nakuru", "text": "North to the national park. Both black and white rhino are here, along with Rothschild’s giraffe, and Baboon Cliff looks down the length of the lake." },
+      { "title": "Nakuru to Bogoria", "text": "Further north to the hot springs and geysers on the western shore, where the flamingo flocks have largely moved in recent years." },
+      { "title": "Bogoria to Baringo", "text": "A short hop to the freshwater lake. An early boat for the Goliath heron colony and the cliffs, with birding that runs to several hundred species." },
+      { "title": "Baringo to Nairobi", "text": "The long run south down the valley, back in the city by late afternoon." }
+    ]
+  },
+  {
+    "id": "fly5", "slug": "flying-safari-mara-samburu", "name": "Flying safari: Mara & Samburu", "nights": 4, "price": 2150,
+    "mode": "air", "scene": "mara", "image": "flyingsafaris-samburu.jpg",
+    "stops": ["nairobi", "mara", "samburu", "nairobi"],
+    "meta": "4 nights · light aircraft · no long drives",
+    "blurb": "Wilson Airport to an airstrip inside each reserve. Forty-five minutes replaces six hours in a vehicle, which is the whole argument for it when your week is short.",
+    "best": "July to October pairs the migration with the northern species at their best.",
+    "days": [
+      { "title": "Fly to the Mara", "text": "Mid-morning departure from Wilson, landing on an airstrip inside the reserve. Met by your guide and driven to camp, with a game drive on the way." },
+      { "title": "Mara", "text": "Morning and afternoon drives. An optional balloon over the plains at dawn, landing to a breakfast set out in the grass." },
+      { "title": "Fly to Samburu", "text": "A short flight north over the Aberdares and Mt Kenya, into an entirely different landscape by lunchtime. Afternoon on the river." },
+      { "title": "Samburu", "text": "A full day for the northern species, and time with a Samburu community if you want it." },
+      { "title": "Fly to Nairobi", "text": "A last morning drive, then the flight back to Wilson, connecting to your onward departure." }
+    ]
+  },
+  {
+    "id": "ug4", "slug": "uganda-gorillas-and-chimps", "name": "Gorillas & chimps, Uganda", "nights": 3, "price": 1890,
+    "mode": "road", "scene": "crater", "image": "Chimpanzee-BwindiNationalPark.jpg",
+    "stops": ["entebbe", "kibale", "bwindi", "entebbe"],
+    "meta": "3 nights · road · permits included",
+    "blurb": "Chimpanzee tracking in Kibale forest, then the gorilla permit at Bwindi. Permits are capped daily and sell out months ahead — the date is the thing to lock first.",
+    "best": "June to September and December to February, when the forest trails are driest.",
+    "days": [
+      { "title": "Entebbe to Kibale", "text": "West across the Ugandan plateau through tea country, arriving at the forest edge in the late afternoon." },
+      { "title": "Chimpanzee tracking", "text": "Into Kibale at dawn with a ranger. An hour with a habituated community once they are found, then the drive south towards Bwindi." },
+      { "title": "Gorilla tracking", "text": "An early briefing, then into the forest. Tracking takes anywhere from one hour to six, and you are allowed one hour with the family." },
+      { "title": "Bwindi to Entebbe", "text": "The long drive north, or an optional charter flight, connecting to your departure." }
+    ]
+  },
+  {
+    "id": "ea10", "slug": "east-africa-highlights", "name": "East Africa highlights", "nights": 9, "price": 2480,
+    "mode": "road", "scene": "crater", "image": "zebras-ngorongoro.jpg",
+    "stops": ["nairobi", "mara", "serengeti", "ngoro", "amboseli", "nairobi"],
+    "meta": "9 nights · road · Kenya and Tanzania",
+    "blurb": "Across the Sand River border from the Mara into the Serengeti, down to the Ngorongoro crater floor, back up through Amboseli. The whole migration ecosystem in one loop.",
+    "best": "July to October for the river crossings; February for calving on the southern Serengeti plains.",
+    "days": [
+      { "title": "Nairobi to the Mara", "text": "West through the Rift, into the reserve by lunch, afternoon drive." },
+      { "title": "Maasai Mara", "text": "A full day in the reserve, with time on the river in season." },
+      { "title": "Mara", "text": "A second full day, reaching the quieter northern conservancies." },
+      { "title": "Into the Serengeti", "text": "Border formalities at Sand River, then south into Tanzania and the northern Serengeti." },
+      { "title": "Serengeti", "text": "A full day on the plains, following the herds wherever they have reached." },
+      { "title": "Central Serengeti", "text": "South through the Seronera valley, the most reliable leopard country on the circuit." },
+      { "title": "To Ngorongoro", "text": "Up onto the crater highlands, arriving at the rim in the afternoon for the view down." },
+      { "title": "Crater floor", "text": "Down at dawn for a full day inside the caldera, where black rhino are still regularly seen." },
+      { "title": "Back to Amboseli", "text": "North across the border at Namanga and into Amboseli for an afternoon drive." },
+      { "title": "Amboseli to Nairobi", "text": "A morning drive under the mountain, then the road back to the city." }
+    ]
+  },
+  {
+    "id": "beach7", "slug": "mara-and-diani", "name": "Mara & Diani", "nights": 6, "price": 1640,
+    "mode": "air", "scene": "beach", "image": "beachgetaways.jpg",
+    "stops": ["nairobi", "mara", "diani"],
+    "meta": "6 nights · air · safari then the reef",
+    "blurb": "Three nights on the reserve, a direct light aircraft transfer to the south coast, three nights on the sand. No backtracking through Nairobi.",
+    "best": "July to October, or December to March when the coast is hot and dry.",
+    "days": [
+      { "title": "Fly to the Mara", "text": "Morning flight from Wilson, straight onto an airstrip in the reserve, afternoon game drive." },
+      { "title": "Maasai Mara", "text": "Morning and afternoon drives across the plains." },
+      { "title": "Mara", "text": "A second full day, with the option of a balloon at dawn." },
+      { "title": "Fly to Diani", "text": "A direct coastal flight, usually via Nairobi, landing at Ukunda. On the beach by mid-afternoon." },
+      { "title": "Diani", "text": "Free. The reef is a short boat ride, and Kisite marine park is a day trip south." },
+      { "title": "Diani", "text": "Free. Shimba Hills, Wasini island or nothing at all." },
+      { "title": "Fly home", "text": "Transfer to Ukunda or Mombasa for your onward flight." }
+    ]
+  }
+]

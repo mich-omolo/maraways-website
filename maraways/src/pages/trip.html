@@ -1,0 +1,53 @@
+<nav class="crumbs"><a href="{{backHref}}">{{backLabel}}</a> <span>/</span> {{name}}</nav>
+<section class="band trip-hero" data-kind="{{scene}}"{{imgattr}}>
+  <div class="band-in">
+    <p class="eyebrow">{{meta}}</p>
+    <h1>{{name}}</h1>
+    <p class="routeline">{{routeline}}</p>
+    <p class="bigprice">from <b>{{price}}</b> <span>per person sharing</span></p>
+    <a class="btn" href="#enquire">Enquire about this route</a>
+  </div>
+</section>
+<section class="light">
+  <div class="wrap trip-grid">
+    <div class="trip-main">
+      <h2>The trip</h2>
+      <p class="lede">{{blurb}}</p>
+      <h2 class="itin-h">Day by day</h2>
+      <ol class="itin">{{itinerary}}</ol>
+    </div>
+    <aside class="trip-side">
+      <div class="facts">
+        <h3>At a glance</h3>
+        <dl><dt>Nights</dt><dd>{{nights}}</dd>
+            <dt>Days</dt><dd>{{days}}</dd>
+            <dt>From</dt><dd>{{price}} pp</dd></dl>
+        <p class="best"><b>When to go.</b> {{best}}</p>
+        <a class="btn" href="#enquire">Get a quote</a>
+      </div>
+      <div class="facts">
+        <h3>What the price includes</h3>
+        <ul class="ticks">
+          <li>All park and reserve fees for the days shown</li>
+          <li>One driver-guide for the whole trip</li>
+          <li>4×4 or extended safari van, window seat for everyone</li>
+          <li>Full board from lunch on day one</li>
+          <li>Drinking water throughout</li>
+        </ul>
+        <h3 class="x">Not included</h3>
+        <ul class="crosses">
+          <li>International flights and visas</li>
+          <li>Tips, drinks and personal spending</li>
+          <li>Optional balloon flights and excursions</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+<section class="light sand">
+  <div class="wrap">
+    <h2>You might also look at</h2>
+    <div class="cards">{{siblings}}</div>
+  </div>
+</section>
+{{enquiry}}

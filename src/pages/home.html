@@ -1,0 +1,94 @@
+<section class="hero">
+  <div class="hero-in">
+    <p class="eyebrow">SAFARIS · BEACHES · CITY BREAKS · WORLDWIDE</p>
+    <h1>Kenya is where we start.<span class="l2">Not where we stop.</span></h1>
+    <p>Twenty years of safaris out of Nairobi, and holidays to the rest of the world for the people who live here. Pick a map, pick a route, see the price.</p>
+    <div class="hero-acts"><a class="btn" href="#plan">Explore the routes</a><a class="btn line" href="#rates">See rates</a></div>
+  </div>
+</section>
+
+<div class="strip">
+  <div><b>KATO bonded</b><span>Client funds protected</span></div>
+  <div><b>IATA ticketing</b><span>Flights, visas, insurance</span></div>
+  <div><b>Inbound &amp; outbound</b><span>Safaris in, holidays out</span></div>
+  <div><b>24/7 while you travel</b><span>Nairobi operations desk</span></div>
+</div>
+
+<section class="planner" id="plan">
+  <div class="panel">
+    <h2>Choose a route</h2>
+    <p class="sub">Safaris draw themselves across the relief map. Worldwide holidays fly out from Nairobi on the globe.</p>
+    <div class="mode" role="tablist" aria-label="Map mode">
+      <button id="m-ea" role="tab" aria-selected="true">East Africa</button>
+      <button id="m-world" role="tab" aria-selected="false">Worldwide</button>
+    </div>
+    <ul class="triplist" id="triplist"></ul>
+    <div class="detail" id="detail" aria-live="polite"></div>
+  </div>
+  <div class="map-space" aria-hidden="true"></div>
+</section>
+
+<section class="band" data-kind="mara" data-key="band:mara" data-src="/images/wildmara.jpg">
+  <div class="band-in">
+    <p class="eyebrow">FEATURED · JULY TO OCTOBER</p>
+    <h2>The crossing season on the Mara</h2>
+    <p>Two million wildebeest and zebra move north out of the Serengeti and come up against the Mara river. The crossings are unscheduled, which is why we put you on the bank early and leave you there.</p>
+    <a class="btn" href="/safaris/maasai-mara-3-days/">See the Mara routes</a>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap">
+    <p class="eyebrow dk">SAFARIS</p>
+    <h2>Nine routes out of Nairobi</h2>
+    <p class="lede">From two nights in the Mara to ten days across Kenya and Tanzania. Every one priced per person, with a full day-by-day itinerary.</p>
+    <div class="cards">{{safariCards}}</div>
+    <p class="more-row"><a class="btn line" href="/safaris/">All safaris</a></p>
+  </div>
+</section>
+
+<section class="light sand">
+  <div class="wrap">
+    <p class="eyebrow dk">WORLDWIDE</p>
+    <h2>And fifteen holidays flying out</h2>
+    <p class="lede">Dubai in five hours, Zanzibar in ninety minutes, Seychelles with no visa on a Kenyan passport. Flights, hotels, transfers and visas from one desk.</p>
+    <div class="cards">{{holidayCards}}</div>
+    <p class="more-row"><a class="btn line" href="/holidays/">All holidays</a></p>
+  </div>
+</section>
+
+<section class="light" id="rates">
+  <div class="wrap">
+    <p class="eyebrow dk">RATES</p>
+    <h2>Prices, printed where you can see them</h2>
+    <h3 class="sub2">EAST AFRICAN SAFARIS</h3>
+    <table class="rates"><caption>Per person sharing, low season, land only.</caption>
+      <thead><tr><th>Route</th><th class="num">Nights</th><th class="num">From (USD pp)</th></tr></thead>
+      <tbody>{{rateEA}}</tbody></table>
+    <h3 class="sub2">WORLDWIDE HOLIDAYS</h3>
+    <table class="rates"><caption>Per person sharing from Nairobi, including return flights and transfers.</caption>
+      <thead><tr><th>Holiday</th><th class="num">Nights</th><th class="num">From (USD pp)</th></tr></thead>
+      <tbody>{{rateINTL}}</tbody></table>
+    <p class="rate-foot">Single supplements, resident and citizen park fees, and high-season dates sit on each route page.</p>
+  </div>
+</section>
+
+<section class="light sand" id="scenes">
+  <div class="wrap">
+    <p class="eyebrow dk">SITES AND SCENES</p>
+    <h2>Where these routes take you</h2>
+    <p class="lede">Every picture named by the park it was taken in.</p>
+    <div class="gallery">{{gallery}}</div>
+  </div>
+</section>
+
+<section class="band" data-kind="beach" data-key="band:coast" data-src="/images/beachgetaways.jpg">
+  <div class="band-in">
+    <p class="eyebrow">COAST AND ISLANDS</p>
+    <h2>Finish on the reef</h2>
+    <p>Most safaris are better with three nights of flat water at the end. Diani is a short flight from the Mara, Zanzibar ninety minutes from Nairobi.</p>
+    <a class="btn" href="/safaris/mara-and-diani/">Mara &amp; Diani</a>
+  </div>
+</section>
+
+{{enquiry}}

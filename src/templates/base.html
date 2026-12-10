@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+<meta name="robots" content="{{robots}}">
+<meta name="theme-color" content="#0B2D4A">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maraways Tours &amp; Travel">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:locale" content="en_KE">
+<meta property="og:image" content="/images/social-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+{{og}}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
+<script type="application/ld+json">{{jsonld}}</script>
+</head>
+<body class="{{bodyclass}}">
+<a class="skip" href="#main">Skip to content</a>
+{{stage}}
+{{header}}
+<main id="main">
+{{body}}
+</main>
+{{footer}}
+<button class="photo-fab" id="photo-fab">Use real photos</button>
+<div class="photo-bar" id="photo-bar">
+  <p id="photo-msg">Drop a JPEG on any picture, or click one to choose a file. Photos stay in this browser — nothing is uploaded.</p>
+  <button id="photo-clear">Clear all photos</button>
+</div>
+<input type="file" id="photo-input" accept="image/*" multiple hidden>
+<script src="/js/three.min.js" defer></script>
+<script src="/js/app.js" defer></script>
+</body>
+</html>

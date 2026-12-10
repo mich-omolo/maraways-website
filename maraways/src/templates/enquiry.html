@@ -1,0 +1,18 @@
+<section class="enq" id="enquire">
+  <div class="wrap">
+    <p class="eyebrow">ENQUIRY</p>
+    <h2>Build an enquiry in twenty seconds</h2>
+    <p class="lede">No message box to compose. Four fields, and it opens in WhatsApp already written.</p>
+    <div class="form">
+      <div class="field"><label for="f-trip">Route or holiday</label><select id="f-trip">{{options}}</select></div>
+      <div class="field"><label for="f-date">Departing</label><input type="date" id="f-date"></div>
+      <div class="field"><label for="f-ad">Adults</label><input type="number" id="f-ad" min="1" max="20" value="2"></div>
+      <div class="field"><label for="f-ch">Children under 12</label><input type="number" id="f-ch" min="0" max="20" value="0"></div>
+      <div class="form-acts">
+        <a class="btn" id="go-wa" href="https://wa.me/{{whatsapp}}">Open in WhatsApp</a>
+        <a class="btn line" id="go-mail" href="mailto:{{email}}">Email it instead</a>
+        <span class="note" id="note"></span>
+      </div>
+    </div>
+  </div>
+</section>

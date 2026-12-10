@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "flight-ticketing", "name": "Flight ticketing", "scene": "dubai",
+    "blurb": "Scheduled and charter seats on any carrier serving Nairobi, reissued and rerouted by the same desk that sold them.",
+    "points": [
+      "Published and negotiated fares on all carriers out of JKIA and Wilson",
+      "Domestic seats to the Mara, Samburu, Diani and Lamu airstrips",
+      "Changes, reissues and refunds handled by a named consultant, not a call centre",
+      "Corporate accounts invoiced monthly against a credit limit"
+    ]
+  },
+  {
+    "slug": "hotel-booking", "name": "Hotel booking", "scene": "beach",
+    "blurb": "Contracted rates in Nairobi, Mombasa and across the region, plus worldwide inventory for outbound travellers.",
+    "points": [
+      "Contracted rates with lodges and camps across Kenya, Tanzania and Uganda",
+      "City hotels in Nairobi and Mombasa for business and transit stays",
+      "Worldwide inventory for outbound clients, booked alongside the flight",
+      "Resident and citizen rates applied automatically where you qualify"
+    ]
+  },
+  {
+    "slug": "airport-transfers", "name": "Airport transfers", "scene": "dubai",
+    "blurb": "Meet-and-greet at JKIA, Wilson and Moi International. Flight numbers watched, waiting time included.",
+    "points": [
+      "Driver inside the terminal with a name board, not waiting in a car park",
+      "Flight numbers monitored, so a delay costs you nothing",
+      "Saloon, SUV and minibus, with child seats on request",
+      "Inter-airport runs between JKIA and Wilson for safari connections"
+    ]
+  },
+  {
+    "slug": "car-rental", "name": "Car rental & self-drive", "scene": "samburu",
+    "blurb": "Saloon, 4×4 and minibus, chauffeured or self-drive, by the day or on long-term corporate contract.",
+    "points": [
+      "Saloon, 4×4 Land Cruiser and extended safari van",
+      "Chauffeured or self-drive, with comprehensive cover included",
+      "Daily, weekly and monthly corporate contracts",
+      "Delivery to your hotel, office or the airport"
+    ]
+  },
+  {
+    "slug": "visas-and-insurance", "name": "Visas & travel insurance", "scene": "dubai",
+    "blurb": "Schengen, UK, US, China and Gulf applications prepared and tracked. Cover placed before you leave.",
+    "points": [
+      "Schengen, UK, US, China, India and Gulf applications prepared and lodged",
+      "Appointment booking and document checks before submission",
+      "Kenyan eTA guidance for your inbound visitors",
+      "Travel and medical insurance placed with a licensed underwriter"
+    ]
+  },
+  {
+    "slug": "corporate-and-groups", "name": "Corporate & group travel", "scene": "crater",
+    "blurb": "Conference and incentive movements, pilgrimage groups, school trips, with consolidated monthly billing.",
+    "points": [
+      "Conference and incentive movements, domestic and outbound",
+      "Pilgrimage groups with visa processing and group leaders",
+      "School and university trips with risk documentation",
+      "One consolidated invoice, monthly, with a named account manager"
+    ]
+  }
+]
